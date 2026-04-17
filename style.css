@@ -1,0 +1,119 @@
+/*css for ai-chatbot*/
+
+        body{
+                background: linear-gradient(to right,#16223e,#16223e,#5454e6,#16223e,#16223e);
+                font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+                text-align: center;
+                display: flex;
+            }
+            .chatcontainer{
+                margin-left: 500px;
+                margin-top: 20px;
+                height: 500px;
+                width: 350px;
+                backdrop-filter: blur(15px);
+                background-color: #1f376e;
+                border: 1px gray;
+                border-radius: 15px;
+                 display: flex;
+                flex-direction: column;
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+            }
+             .chatheader{
+                background: #0f172a;
+                border-radius: 15px;
+                color: white;
+                padding: 15px;
+                text-align: center;
+                font-weight: bold;
+            }
+            .chatbox{
+                height:45opx;
+                flex: 1;
+                padding: 15px;
+                overflow-y: auto;
+                gap: 10px;
+            }
+
+            .inputarea{
+                   
+                    display: flex;
+                    border: 1px solid #ddd;
+                    border-radius: 5px;
+                }
+           .input{
+                    flex: 1;
+                   
+                    outline: none;
+                    color: #000208;
+                    border: none;
+                }
+
+            button{
+                width: 80px;
+                background-color:#16223e;
+                color: white;
+                border: 1px solid gray;
+                border-radius: 15px;
+                height: 40px;
+                padding-top:8px;
+                padding-bottom: 8px;
+                margin-bottom: 10px;
+                cursor: pointer;
+                transition: 0.3s;
+            }
+            button:hover{
+                 background: #3155a9;
+            }
+
+            input{
+                flex: 1;
+                padding: 10px 14px;
+                border-radius: 15px;
+                max-width: 100%;
+                line-height: 1.4;
+                font-size: 14px;
+                white-space: pre-line;
+                animation: fadeIn 0.3s ease;
+            }
+
+            .message{
+                margin:10px 0;
+                padding:10px;
+                border-radius:10px;
+                max-width: auto;
+                animation: fadeIn 0.4s ease;
+            }
+
+            .user{
+                align-self: flex-end;
+                text-align: right;
+                background: #3155a9;
+                color: white;
+            }
+
+            .bot{   
+                    align-self: flex-start;
+                    text-align: left;
+                    background: #f1f1f1;
+                    color: #333;
+                }
+            .sidebar{
+                    position: fixed;
+                    top: 0;
+                    left: 0;
+                    width:300px;
+                    height:100vh;
+                    background-color: #000208;
+                     width:150px;
+                     padding-left:20px;
+                     color:white;
+                }
+
+                .sidebar ul{
+                     padding-left:20px;
+                }
+
+                .sidebar li{
+                    margin:10px 0;
+                }
